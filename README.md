@@ -1,18 +1,15 @@
-# Từ Vựng HSK 5 — Bài 19 đến Bài 23 (Tối ưu iPhone, iPad & Web)
+# Từ Vựng HSK 5 — Bài 19 đến Bài 23 (Bản Nâng Cấp Luyện Nhớ Sâu & iOS)
 
-Trang web học từ vựng HSK 5 (Giáo trình chuẩn HSK 5 Hạ) gồm trọn bộ **207 từ mới** của **5 bài**:
-- **Bài 19:** 家乡的萝卜饼 — Bánh củ cải quê hương (44 từ)
-- **Bài 20:** 小人书摊 — Sạp truyện tranh nhỏ (38 từ)
-- **Bài 21:** 汉字叔叔：一个美国人的汉字情缘 — Chú Hán Tự: Người Mỹ có duyên với chữ Hán (44 từ)
-- **Bài 22:** 阅读与思考 — Đọc sách và suy nghĩ (36 từ)
-- **Bài 23:** 放手 — Buông tay (45 từ)
+Trọn bộ **207 từ mới HSK 5 Hạ** (Bài 19, 20, 21, 22, 23) thiết kế tối ưu cho **iPhone, iPad (Safari)** và máy tính.
 
-## Tối ưu riêng cho iPhone & iPad (iOS / iPadOS Safari)
-- **Phát âm chuẩn Phổ thông (`zh-CN`):** Tự động ưu tiên giọng tiếng Trung phổ thông (`Tingting` trên iOS/iPadOS), tránh bị nhận nhầm sang giọng Quảng Đông (`zh-HK`), kèm bộ chống treo âm thanh khi đọc tự động liên tiếp trên Safari.
-- **Cài ra màn hình chính như App:** Mở link trên Safari → bấm **Chia sẻ (Share) → Thêm vào MH chính (Add to Home Screen)** để chạy toàn màn hình không thanh địa chỉ.
-- **Giao diện cảm ứng:** Thẻ từ vựng tối ưu cho màn hình dọc iPhone và màn hình ngang iPad; chế độ Flashcard hỗ trợ **vuốt trái/phải** để chuyển từ.
-
-## Cách đẩy lên GitHub Pages
-1. Giải nén file `.zip` để lấy `index.html` và `README.md`.
-2. Đưa 2 file này lên thư mục gốc của một Repository **Public** trên GitHub.
-3. Vào **Settings → Pages → Build and deployment**, chọn **Deploy from a branch** → nhánh `main` (`/ (root)`) → bấm **Save** để lấy link mở trên iPhone/iPad.
+## Các nâng cấp chính
+1. **Kiểm soát tốc độ đọc sâu & Luyện nhại (Shadowing):**
+   - Tốc độ mặc định hạ xuống **`0.60x` (Chậm rõ)**, bổ sung mức **`0.45x` (Siêu chậm)** để nghe rõ từng biến điệu thanh điệu.
+   - Mỗi từ đều có 3 nút phát âm nhanh: `🔊` (tốc độ đang chọn), `🐢` (đọc siêu chậm `0.45x` ngay lập tức), và `🔤` (tách rời từng chữ Hán đơn lẻ).
+   - Chế độ **Nghe & Nhại tự động** đọc mỗi từ **2 lần** (Tốc độ thường → Siêu chậm `0.48x`), chừa khoảng lặng `1.3s` để nhại theo rồi mới đọc câu ví dụ.
+2. **4 Chế độ học chủ động (Active Recall):**
+   - **📋 Bảng từ:** Tra cứu nhanh, che Pinyin/Nghĩa để tự kiểm tra.
+   - **🃏 Flashcard + Luyện Nghe:** Có tùy chọn **Ẩn chữ Hán trước khi lật** để luyện phản xạ nghe thuần túy, vuốt trái/phải trên iPhone/iPad và tự đánh giá `🔴 Chưa thuộc` / `🟢 Đã thuộc`.
+   - **🧠 Trắc nghiệm 4 đáp án:** 3 kiểu hỏi (`Hán → Việt`, `Việt → Hán`, `Nghe → Chọn từ`). Câu sai tự động đưa vào danh sách **Cần ôn**.
+   - **✍️ Điền từ vào ngữ cảnh:** Đục lỗ câu ví dụ thực tế của HSK 5 để luyện kỹ năng đọc hiểu.
+3. **Theo dõi tiến độ thực tế:** Thanh tiến độ từng bài hiển thị tỷ lệ `% đã thuộc` và lọc riêng nhóm từ **Cần ôn / Chưa thuộc**.
